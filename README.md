@@ -37,7 +37,7 @@ Cada CSV debe contener al menos:
 
 ---
 
-## 🚀 Instalación
+## Instalación
 
 ```bash
 # 1. (opcional) crear entorno virtual
@@ -51,7 +51,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Ejecución
+## Ejecución
 
 ```bash
 streamlit -m streamlit run app.py
@@ -69,7 +69,7 @@ Abre el navegador en `http://localhost:8501`.
 
 ---
 
-## 🧠 Arquitectura del modelo
+## Arquitectura del modelo
 
 ```
 Input (128×128×3)
